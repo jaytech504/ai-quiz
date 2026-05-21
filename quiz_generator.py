@@ -9,16 +9,7 @@ nltk.download("punkt", quiet=True)
 nltk.download("stopwords", quiet=True)
 
 def summarize_text(input_text, max_length=100):
-    """
-    Generate a summary of the input text using the Hugging Face transformers pipeline.
-
-    Parameters:
-        input_text (str): The input text to summarize.
-        max_length (int): The maximum length of the summary.
-
-    Returns:
-        str: The summary of the input text.
-    """
+  
     summarizer = pipeline("summarization", model="t5-small")
     summary = summarizer(input_text, max_length=max_length, min_length=30, do_sample=False)
     return summary[0]["summary_text"]
