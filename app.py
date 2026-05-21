@@ -3,7 +3,7 @@ from quiz_generator import generate_mcqs, summarize_text
 import PyPDF2
 import io
 
-# Streamlit app setup
+
 st.set_page_config(
     page_title="AI Quiz Generator",
     page_icon="🧠",
@@ -11,7 +11,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Header
+
 st.markdown(
     """
     <style>
@@ -25,7 +25,7 @@ st.markdown(
 st.title("🧠 AI Quiz Generator")
 st.subheader("📂 Upload a file, generate a quiz, and get a summary of the content!")
 
-# Sidebar for user interaction
+
 st.sidebar.title("⚙️ Options")
 quiz_size = st.sidebar.selectbox(
     "Select the number of questions for the quiz:",
