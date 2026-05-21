@@ -22,7 +22,7 @@ The AI Quiz Generator is a Streamlit-powered application that allows users to ge
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/your-username/ai-quiz-generator.git
+git clone https://github.com/jaytech504/ai-quiz.git
 cd ai-quiz-generator
 
 2️⃣ Create a Virtual Environment
@@ -84,15 +84,11 @@ PyPDF2 (PDF processing) 📑
 
 ✅ More quiz types (True/False, Fill in the Blanks)
 
-✅ Advanced distractor generation for MCQs
-
 🎯 Contributing
 
 Contributions are welcome! Feel free to fork this repo and submit a pull request.
 
-📜 License
 
-This project is licensed under the MIT License.
 
 ⭐ If you found this useful, don't forget to star the repo!
 
